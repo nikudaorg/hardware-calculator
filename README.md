@@ -16,7 +16,7 @@ Vendor manuals and toolchain binaries are not bundled.
 
 RP2350B + LT7683 graphics controller + 3.5" 320x240 ST7272A RGB panel (LMT035QV015U).
 
-#### Layout
+### Layout
 - `fw/bridge/`   pico-sdk C firmware: USB CDC command protocol for LT7683 (16-bit 8080 bus), I2C, GPIO, key matrix. Crash/watchdog -> BOOTSEL fallback. Build: `cd fw/bridge/build && ninja` (needs `PICO_SDK_PATH=tools/pico-sdk`, toolchain in `tools/arm-gnu-toolchain-*/bin`).
 - `fw/bridge/build/bridge.uf2` is the generated firmware. Reflash: `picotool reboot -f -u && picotool load -x fw/bridge/build/bridge.uf2`.
 - `tools/bridge.py` host library (register access, fills, lines, rounded rects, circles, text with internal 8x16/12x24/16x32 fonts).
