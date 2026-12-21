@@ -1,0 +1,1533 @@
+
+### C1  (2 pads)
+    1 ?                3V3
+    2 ?                GND
+
+### C2  (2 pads)
+    1 ?                3V3
+    2 ?                GND
+
+### C3  (2 pads)
+    1 ?                3V3
+    2 ?                GND
+
+### C4  (2 pads)
+    1 ?                3V3
+    2 ?                GND
+
+### C5  (2 pads)
+    1 ?                3V3
+    2 ?                GND
+
+### C7  (2 pads)
+    1 ?                3V3
+    2 ?                GND
+
+### C8  (2 pads)
+    1 ?                3V3
+    2 ?                GND
+
+### C14  (2 pads)
+    1 ?                GND
+    2 ?                3V3
+
+### C15  (2 pads)
+    1 ?                1V1
+    2 ?                GND
+
+### C16  (2 pads)
+    1 ?                1V1
+    2 ?                GND
+
+### C18  (2 pads)
+    1 ?                GND
+    2 ?                3V3
+
+### C19  (2 pads)
+    1 ?                3V3
+    2 ?                GND
+
+### C20  (2 pads)
+    1 ?                GND
+    2 ?                $1N70685
+
+### C21  (2 pads)
+    1 ?                3V3
+    2 ?                GND
+
+### C22  (2 pads)
+    1 ?                3V3
+    2 ?                GND
+
+### C23  (2 pads)
+    1 1                $1N39603
+    2 ?                GND
+
+### C24  (2 pads)
+    1 ?                1V1
+    2 ?                GND
+
+### C26  (2 pads)
+    1 1                GND
+    2 ?                $1N39533
+
+### C30  (2 pads)
+    1 ?                GND
+    2 ?                BAT
+
+### C40  (2 pads)
+    1 ?                3V3
+    2 ?                GND
+
+### C54  (2 pads)
+    1 ?                $6N1412
+    2 ?                GND
+
+### C55  (2 pads)
+    1 ?                $6N1455
+    2 ?                GND
+
+### C65  (2 pads)
+    1 CS#              GND
+    2 ?                VBUS
+
+### C66  (2 pads)
+    1 ?                VIN
+    2 ?                GND
+
+### C70  (2 pads)
+    1 ?                GND
+    2 ?                LT_VDD_C
+
+### C71  (2 pads)
+    1 ?                GND
+    2 ?                LT_VDD_C
+
+### C72  (2 pads)
+    1 ?                GND
+    2 ?                LT_VDD_C
+
+### C73  (2 pads)
+    1 ?                LT_VDD_C
+    2 ?                GND
+
+### C74  (2 pads)
+    1 ?                LT_VDD_C
+    2 ?                GND
+
+### C75  (2 pads)
+    1 ?                LT_VDD_C
+    2 ?                GND
+
+### C76  (2 pads)
+    1 ?                3V3
+    2 ?                GND
+
+### C77  (2 pads)
+    1 ?                3V3
+    2 ?                GND
+
+### C78  (2 pads)
+    1 ?                3V3
+    2 ?                GND
+
+### C79  (2 pads)
+    1 ?                3V3
+    2 ?                GND
+
+### C80  (2 pads)
+    1 ?                3V3
+    2 ?                GND
+
+### C81  (2 pads)
+    1 ?                3V3
+    2 ?                GND
+
+### C84  (2 pads)
+    1 ?                3V3
+    2 ?                GND
+
+### C85  (2 pads)
+    1 ?                3V3
+    2 ?                GND
+
+### C86  (2 pads)
+    1 ?                GND
+    2 ?                3V3
+
+### C87  (2 pads)
+    1 ?                3V3
+    2 ?                GND
+
+### C88  (2 pads)
+    1 ?                GND
+    2 ?                1V1
+
+### C89  (2 pads)
+    1 ?                GND
+    2 ?                3V3
+
+### C90  (2 pads)
+    1 ?                GND
+    2 ?                $4N4816
+
+### C91  (2 pads)
+    1 ?                GND
+    2 ?                $4N4815
+
+### C93  (2 pads)
+    1 ?                BAT
+    2 ?                GND
+
+### C102  (2 pads)
+    1 ?                VIN
+    2 ?                GND
+
+### C103  (2 pads)
+    1 ?                VIN
+    2 ?                GND
+
+### C104  (2 pads)
+    1 ?                VIN
+    2 ?                GND
+
+### C105  (2 pads)
+    1 ?                GND
+    2 2                3V3
+
+### C106  (2 pads)
+    1 ?                $3N32959
+    2 GND              GND
+
+### C107  (2 pads)
+    1 ?                GND
+    2 ?                3V3
+
+### C108  (2 pads)
+    1 ?                GND
+    2 ?                3V3
+
+### C109  (2 pads)
+    1 ?                VIN
+    2 ?                GND
+
+### C110  (2 pads)
+    1 ?                GND
+    2 ?                LEDA
+
+### C111  (2 pads)
+    1 ?                GND
+    2 ?                $3N35805
+
+### C113  (2 pads)
+    1 ?                3V3
+    2 ?                GND
+
+### C114  (2 pads)
+    1 ?                3V3
+    2 ?                GND
+
+### C115  (2 pads)
+    1 ?                3V3
+    2 ?                GND
+
+### C116  (2 pads)
+    1 ?                3V3
+    2 ?                GND
+
+### C117  (2 pads)
+    1 ?                3V3
+    2 ?                GND
+
+### C118  (2 pads)
+    1 ?                3V3
+    2 ?                GND
+
+### C119  (2 pads)
+    1 ?                3V3
+    2 ?                GND
+
+### C120  (2 pads)
+    1 ?                $3N41614
+    2 ?                GND
+
+### CN1  (2 pads)
+    1 ?                BAT
+    2 ?                GND
+
+### D1  (2 pads)
+    1 ?                VBUS
+    2 ?                GND
+
+### D3  (2 pads)
+    1 ?                LEDA
+    2 ?                SW_DISP
+
+### D4  (2 pads)
+    1 ?                D-
+    2 ?                GND
+
+### D5  (2 pads)
+    1 ?                D+
+    2 ?                GND
+
+### D6  (2 pads)
+    1 ?                $4N24924
+    2 ?                BTN_COLUMN3
+
+### D7  (2 pads)
+    1 ?                $4N24968
+    2 ?                BTN_COLUMN4
+
+### D8  (2 pads)
+    1 ?                $4N25012
+    2 ?                BTN_COLUMN5
+
+### D9  (2 pads)
+    1 ?                $4N25064
+    2 ?                BTN_COLUMN6
+
+### D10  (2 pads)
+    1 ?                $4N24837
+    2 ?                BTN_COLUMN1
+
+### D11  (2 pads)
+    1 ?                $4N24882
+    2 ?                BTN_COLUMN2
+
+### D12  (2 pads)
+    1 ?                $4N24787
+    2 ?                BTN_COLUMN6
+
+### D13  (2 pads)
+    1 ?                $4N24469
+    2 ?                $4N16524
+
+### D14  (2 pads)
+    1 ?                $4N24509
+    2 ?                $4N16537
+
+### D15  (2 pads)
+    1 ?                $4N24551
+    2 ?                $4N16535
+
+### D16  (2 pads)
+    1 ?                $4N24593
+    2 ?                $4N16533
+
+### D17  (2 pads)
+    1 ?                $4N24634
+    2 ?                BTN_COLUMN5
+
+### D18  (2 pads)
+    1 ?                $4N24176
+    2 ?                BTN_COLUMN6
+
+### D19  (2 pads)
+    1 ?                $4N24422
+    2 ?                $4N10097
+
+### D20  (2 pads)
+    1 ?                $4N24380
+    2 ?                $4N10035
+
+### D21  (2 pads)
+    1 ?                $4N24335
+    2 ?                $4N9816
+
+### D22  (2 pads)
+    1 ?                $4N24292
+    2 ?                $4N10247
+
+### D23  (2 pads)
+    1 ?                $4N24252
+    2 ?                BTN_COLUMN5
+
+### D24  (2 pads)
+    1 ?                $4N23875
+    2 ?                BTN_COLUMN6
+
+### D25  (2 pads)
+    1 ?                $4N24114
+    2 ?                $4N10097
+
+### D26  (2 pads)
+    1 ?                $4N16576
+    2 ?                $4N10035
+
+### D27  (2 pads)
+    1 ?                $4N24078
+    2 ?                $4N9816
+
+### D28  (2 pads)
+    1 ?                $4N24042
+    2 ?                $4N10247
+
+### D29  (2 pads)
+    1 ?                $4N24006
+    2 ?                BTN_COLUMN5
+
+### D30  (2 pads)
+    1 ?                $4N23655
+    2 ?                BTN_COLUMN5
+
+### D31  (2 pads)
+    1 ?                $4N23696
+    2 ?                BTN_COLUMN6
+
+### D32  (2 pads)
+    1 ?                $4N23479
+    2 ?                $4N10097
+
+### D33  (2 pads)
+    1 ?                $4N23483
+    2 ?                $4N10035
+
+### D34  (2 pads)
+    1 ?                $4N23487
+    2 ?                $4N9816
+
+### D35  (2 pads)
+    1 ?                $4N23491
+    2 ?                $4N10247
+
+### D36  (2 pads)
+    1 ?                $4N23612
+    2 ?                BTN_COLUMN5
+
+### D37  (2 pads)
+    1 ?                $4N23171
+    2 ?                $4N10097
+
+### D38  (2 pads)
+    1 ?                $4N23288
+    2 ?                $4N10035
+
+### D39  (2 pads)
+    1 ?                $4N23294
+    2 ?                $4N9816
+
+### D40  (2 pads)
+    1 ?                $4N23300
+    2 ?                $4N10247
+
+### D41  (2 pads)
+    1 ?                $4N23100
+    2 ?                BTN_COLUMN5
+
+### D42  (2 pads)
+    1 ?                $4N23155
+    2 ?                $4N10097
+
+### D43  (2 pads)
+    1 ?                $4N23141
+    2 ?                $4N10035
+
+### D44  (2 pads)
+    1 ?                $4N23131
+    2 ?                $4N9816
+
+### D45  (2 pads)
+    1 ?                $4N23107
+    2 ?                $4N10247
+
+### FPC1  (56 pads)
+    1 ?                LEDK
+    2 2                LEDK
+    3 ?                LEDA
+    4 ?                LEDA
+    5 ?                
+    6 ?                
+    7 ?                
+    8 ?                $6N32090
+    9 ?                $6N32221
+   10 ?                $6N32216
+   11 ?                $6N32204
+   12 ?                $6N24512
+   13 ?                $6N24520
+   14 ?                $6N24504
+   15 ?                $6N24496
+   16 ?                $6N24434
+   17 ?                $6N24426
+   18 ?                $6N24418
+   19 ?                $6N24157
+   20 ?                $6N24149
+   21 ?                $6N24141
+   22 ?                $6N24135
+   23 ?                $6N24075
+   24 ?                $6N24069
+   25 ?                $6N24063
+   26 ?                $6N24057
+   27 ?                $6N24274
+   28 ?                $6N23913
+   29 ?                $6N23925
+   30 ?                $6N23919
+   31 ?                $6N21772
+   32 ?                $6N23542
+   33 ?                $6N21859
+   34 ?                $6N23527
+   35 ?                $6N21949
+   36 ?                HSYNC_R
+   37 ?                VSYNC_R
+   38 ?                DCLK_R
+   39 ?                
+   40 ?                
+   41 ?                3V3
+   42 ?                3V3
+   43 ?                
+   44 ?                
+   45 ?                
+   46 ?                
+   47 ?                
+   48 ?                GND
+   49 ?                GND
+   50 ?                GND
+   51 ?                
+   52 ?                DEN_R
+   53 ?                GND
+   54 ?                GND
+   55 ?                
+   56 ?                
+
+### H1  (4 pads)
+    1 ?                SCL
+    2 ?                SDA
+    3 ?                3V3
+    4 ?                GND
+
+### H2  (4 pads)
+    1 ?                GND
+    2 ?                $6N32221
+    3 ?                $6N32216
+    4 ?                $6N32204
+
+### L1  (2 pads)
+    1 ?                1V1
+    2 ?                $1N39335
+
+### L2  (2 pads)
+    1 ?                SW_DISP
+    2 ?                VIN
+
+### R1  (2 pads)
+    1 ?                QSPI_SS
+    2 ?                3V3
+
+### R2  (2 pads)
+    1 ?                QSPI_SS2
+    2 ?                3V3
+
+### R3  (2 pads)
+    1 ?                D+
+    2 ?                $1N40194
+
+### R4  (2 pads)
+    1 ?                D-
+    2 ?                $1N40157
+
+### R5  (2 pads)
+    1 ?                3V3
+    2 ?                $1N70685
+
+### R26  (2 pads)
+    1 ?                $4N16524
+    2 ?                BTN_COLUMN1
+
+### R27  (2 pads)
+    1 ?                $4N16537
+    2 ?                BTN_COLUMN2
+
+### R28  (2 pads)
+    1 ?                $4N16535
+    2 ?                BTN_COLUMN3
+
+### R29  (2 pads)
+    1 ?                $4N16533
+    2 ?                BTN_COLUMN4
+
+### R40  (2 pads)
+    1 ?                $4N10097
+    2 ?                $4N16524
+
+### R41  (2 pads)
+    1 ?                $4N10035
+    2 ?                $4N16537
+
+### R42  (2 pads)
+    1 ?                $4N9816
+    2 ?                $4N16535
+
+### R43  (2 pads)
+    1 ?                $4N10247
+    2 ?                $4N16533
+
+### R69  (2 pads)
+    1 ?                $1N39598
+    2 ?                $1N39603
+
+### R70  (2 pads)
+    1 ?                $1N90934
+    2 ?                QSPI_SS
+
+### R71  (2 pads)
+    1 ?                GND
+    2 ?                $1N90905
+
+### R72  (2 pads)
+    1 ?                GND
+    2 ?                $3N2832
+
+### R73  (2 pads)
+    1 ?                GND
+    2 ?                $3N2830
+
+### R76  (2 pads)
+    1 ?                $3N13398
+    2 ?                GND
+
+### R80  (2 pads)
+    1 ?                3V3
+    2 ?                CH_PGOOD#
+
+### R81  (2 pads)
+    1 ?                3V3
+    2 ?                CHG_STATE#
+
+### R82  (2 pads)
+    1 ?                GND
+    2 ?                BAT_TS
+
+### R86  (2 pads)
+    1 ?                PAD0
+    2 ?                $4N31721
+
+### R87  (2 pads)
+    1 ?                PAD1
+    2 ?                $4N31763
+
+### R88  (2 pads)
+    1 ?                PAD2
+    2 ?                $4N31805
+
+### R89  (2 pads)
+    1 ?                PAD3
+    2 ?                $4N31847
+
+### R90  (2 pads)
+    1 ?                PAD4
+    2 ?                $4N31889
+
+### R91  (2 pads)
+    1 ?                $4N32085
+    2 ?                PAD8
+
+### R92  (2 pads)
+    1 ?                $4N32083
+    2 ?                PAD7
+
+### R93  (2 pads)
+    1 ?                $4N32081
+    2 ?                PAD6
+
+### R94  (2 pads)
+    1 ?                $4N32079
+    2 ?                PAD5
+
+### R97  (2 pads)
+    1 ?                3V3
+    2 ?                TOUCH_INT
+
+### R100  (2 pads)
+    1 ?                3V3
+    2 ?                SDA
+
+### R101  (2 pads)
+    1 ?                3V3
+    2 ?                SCL
+
+### R102  (2 pads)
+    1 ?                $3N23139
+    2 ?                GND
+
+### R111  (2 pads)
+    1 ?                FB_3V3
+    2 ?                3V3
+
+### R112  (2 pads)
+    1 1                FB_3V3
+    2 ?                GND
+
+### R113  (2 pads)
+    1 K                LEDK
+    2 ?                GND
+
+### R114  (2 pads)
+    1 ?                FB_DISP
+    2 ?                LEDK
+
+### R115  (2 pads)
+    1 ?                FB_DISP
+    2 ?                $3N35805
+
+### R116  (2 pads)
+    1 ?                V_DISP_PWM
+    2 ?                $3N35805
+
+### R118  (2 pads)
+    1 ?                CH_EN2
+    2 ?                GND
+
+### R119  (2 pads)
+    1 ?                CH_EN1
+    2 ?                GND
+
+### R120  (2 pads)
+    1 ?                GND
+    2 ?                CH_CE#
+
+### R121  (2 pads)
+    1 ?                $3N13652
+    2 ?                GND
+
+### R122  (2 pads)
+    1 ?                $6N1412
+    2 ?                $6N1455
+
+### R123  (2 pads)
+    1 ?                $3N3043
+    2 ?                $3N41614
+
+### RN1  (8 pads)
+    1 ?                $6N21949
+    2 ?                $6N23527
+    3 ?                $6N21859
+    4 ?                $6N23542
+    5 ?                $6N23545
+    6 ?                $6N23537
+    7 ?                $6N23530
+    8 ?                $6N21952
+
+### RN2  (8 pads)
+    1 ?                $6N21772
+    2 ?                $6N23919
+    3 ?                $6N23925
+    4 ?                $6N23913
+    5 ?                $6N23916
+    6 ?                $6N23928
+    7 ?                $6N23922
+    8 ?                $6N23986
+
+### RN3  (8 pads)
+    1 ?                $6N24274
+    2 ?                $6N24057
+    3 ?                $6N24063
+    4 ?                $6N24069
+    5 ?                $6N24072
+    6 ?                $6N24066
+    7 ?                $6N24060
+    8 ?                $6N24277
+
+### RN4  (8 pads)
+    1 ?                $6N24075
+    2 ?                $6N24135
+    3 ?                $6N24141
+    4 ?                $6N24149
+    5 ?                $6N24154
+    6 ?                $6N24146
+    7 ?                $6N24138
+    8 ?                $6N24078
+
+### RN5  (8 pads)
+    1 ?                $6N24157
+    2 ?                $6N24418
+    3 ?                $6N24426
+    4 ?                $6N24434
+    5 ?                $6N24429
+    6 ?                $6N24421
+    7 ?                $6N24413
+    8 ?                $6N24405
+
+### RN6  (8 pads)
+    1 ?                $6N24496
+    2 ?                $6N24504
+    3 ?                $6N24520
+    4 ?                $6N24512
+    5 ?                $6N24507
+    6 ?                $6N24515
+    7 ?                $6N24499
+    8 ?                $6N24491
+
+### RN7  (8 pads)
+    1 ?                DCLK_R
+    2 ?                DEN_R
+    3 ?                HSYNC_R
+    4 ?                VSYNC_R
+    5 ?                $6N25685
+    6 ?                $6N30909
+    7 ?                $6N25945
+    8 ?                $6N30905
+
+### SW3  (6 pads)
+    1 ?                
+    2 ?                $4N24837
+    3 ?                BTN_ROW1
+    4 ?                
+    5 ?                
+    6 ?                
+
+### SW4  (6 pads)
+    1 ?                
+    2 ?                $4N24882
+    3 ?                BTN_ROW1
+    4 ?                
+    5 ?                
+    6 ?                BTN_ROW1
+
+### SW5  (6 pads)
+    1 ?                
+    2 ?                $4N24924
+    3 ?                BTN_ROW1
+    4 ?                
+    5 ?                
+    6 ?                BTN_ROW1
+
+### SW6  (6 pads)
+    1 ?                
+    2 ?                $4N24968
+    3 ?                BTN_ROW1
+    4 ?                
+    5 ?                
+    6 ?                BTN_ROW1
+
+### SW7  (6 pads)
+    1 ?                
+    2 ?                $4N25012
+    3 ?                BTN_ROW1
+    4 ?                
+    5 ?                
+    6 ?                BTN_ROW1
+
+### SW8  (6 pads)
+    1 ?                
+    2 ?                
+    3 ?                
+    4 ?                
+    5 ?                $4N25064
+    6 ?                BTN_ROW1
+
+### SW9  (6 pads)
+    1 ?                
+    2 ?                $4N24593
+    3 ?                BTN_ROW2
+    4 ?                
+    5 ?                
+    6 ?                BTN_ROW2
+
+### SW10  (6 pads)
+    1 ?                
+    2 ?                $4N24634
+    3 ?                BTN_ROW2
+    4 ?                
+    5 ?                
+    6 ?                BTN_ROW2
+
+### SW11  (6 pads)
+    1 ?                
+    2 ?                
+    3 ?                
+    4 ?                
+    5 ?                $4N24787
+    6 ?                BTN_ROW2
+
+### SW12  (6 pads)
+    1 ?                
+    2 ?                $4N24469
+    3 ?                BTN_ROW2
+    4 ?                
+    5 ?                
+    6 ?                
+
+### SW13  (6 pads)
+    1 ?                
+    2 ?                $4N24509
+    3 ?                BTN_ROW2
+    4 ?                
+    5 ?                
+    6 ?                BTN_ROW2
+
+### SW14  (6 pads)
+    1 ?                
+    2 ?                $4N24551
+    3 ?                BTN_ROW2
+    4 ?                
+    5 ?                
+    6 ?                BTN_ROW2
+
+### SW15  (6 pads)
+    1 ?                
+    2 ?                $4N24422
+    3 ?                BTN_ROW3
+    4 ?                
+    5 ?                
+    6 ?                
+
+### SW16  (6 pads)
+    1 ?                
+    2 ?                $4N24380
+    3 ?                BTN_ROW3
+    4 ?                
+    5 ?                
+    6 ?                BTN_ROW3
+
+### SW17  (6 pads)
+    1 ?                
+    2 ?                $4N24335
+    3 ?                BTN_ROW3
+    4 ?                
+    5 ?                
+    6 ?                BTN_ROW3
+
+### SW18  (6 pads)
+    1 ?                
+    2 ?                $4N24292
+    3 ?                BTN_ROW3
+    4 ?                
+    5 ?                
+    6 ?                BTN_ROW3
+
+### SW19  (6 pads)
+    1 ?                
+    2 ?                $4N24252
+    3 ?                BTN_ROW3
+    4 ?                
+    5 ?                
+    6 ?                BTN_ROW3
+
+### SW20  (6 pads)
+    1 ?                
+    2 ?                
+    3 ?                
+    4 ?                
+    5 ?                $4N24176
+    6 ?                BTN_ROW3
+
+### SW21  (6 pads)
+    1 ?                
+    2 ?                $4N24114
+    3 ?                BTN_ROW4
+    4 ?                
+    5 ?                
+    6 ?                
+
+### SW22  (6 pads)
+    1 ?                
+    2 ?                
+    3 ?                
+    4 ?                
+    5 ?                $4N16576
+    6 ?                BTN_ROW4
+
+### SW23  (6 pads)
+    1 ?                
+    2 ?                $4N24078
+    3 ?                BTN_ROW4
+    4 ?                
+    5 ?                
+    6 ?                BTN_ROW4
+
+### SW24  (6 pads)
+    1 ?                
+    2 ?                $4N24042
+    3 ?                BTN_ROW4
+    4 ?                
+    5 ?                
+    6 ?                BTN_ROW4
+
+### SW25  (6 pads)
+    1 ?                
+    2 ?                $4N24006
+    3 ?                BTN_ROW4
+    4 ?                
+    5 ?                
+    6 ?                
+
+### SW26  (6 pads)
+    1 ?                
+    2 ?                
+    3 ?                
+    4 ?                
+    5 ?                $4N23875
+    6 ?                BTN_ROW4
+
+### SW27  (6 pads)
+    1 ?                
+    2 ?                $4N23479
+    3 ?                BTN_ROW5
+    4 ?                
+    5 ?                
+    6 ?                
+
+### SW28  (6 pads)
+    1 ?                
+    2 ?                $4N23483
+    3 ?                BTN_ROW5
+    4 ?                
+    5 ?                
+    6 ?                BTN_ROW5
+
+### SW29  (6 pads)
+    1 ?                
+    2 ?                $4N23487
+    3 ?                BTN_ROW5
+    4 ?                
+    5 ?                
+    6 ?                BTN_ROW5
+
+### SW30  (6 pads)
+    1 ?                
+    2 ?                $4N23491
+    3 ?                BTN_ROW5
+    4 ?                
+    5 ?                
+    6 ?                BTN_ROW5
+
+### SW31  (6 pads)
+    1 ?                
+    2 ?                
+    3 ?                
+    4 ?                
+    5 ?                $4N23655
+    6 ?                BTN_ROW5
+
+### SW32  (6 pads)
+    1 ?                
+    2 ?                
+    3 ?                
+    4 ?                
+    5 ?                $4N23696
+    6 ?                BTN_ROW5
+
+### SW33  (6 pads)
+    1 ?                
+    2 ?                $4N23171
+    3 ?                BTN_ROW6
+    4 ?                
+    5 ?                
+    6 ?                
+
+### SW34  (6 pads)
+    1 ?                
+    2 ?                $4N23288
+    3 ?                BTN_ROW6
+    4 ?                
+    5 ?                
+    6 ?                BTN_ROW6
+
+### SW35  (6 pads)
+    1 ?                
+    2 ?                $4N23294
+    3 ?                BTN_ROW6
+    4 ?                
+    5 ?                
+    6 ?                BTN_ROW6
+
+### SW36  (6 pads)
+    1 ?                
+    2 ?                $4N23300
+    3 ?                BTN_ROW6
+    4 ?                
+    5 ?                
+    6 ?                BTN_ROW6
+
+### SW37  (6 pads)
+    1 ?                
+    2 ?                
+    3 ?                
+    4 ?                
+    5 ?                $4N23612
+    6 ?                BTN_ROW6
+
+### SW38  (6 pads)
+    1 ?                
+    2 ?                $4N23155
+    3 ?                BTN_ROW7
+    4 ?                
+    5 ?                
+    6 ?                
+
+### SW39  (6 pads)
+    1 ?                
+    2 ?                $4N23141
+    3 ?                BTN_ROW7
+    4 ?                
+    5 ?                
+    6 ?                BTN_ROW7
+
+### SW40  (6 pads)
+    1 ?                
+    2 ?                $4N23131
+    3 ?                BTN_ROW7
+    4 ?                
+    5 ?                
+    6 ?                BTN_ROW7
+
+### SW41  (6 pads)
+    1 ?                
+    2 ?                $4N23107
+    3 ?                BTN_ROW7
+    4 ?                
+    5 ?                
+    6 ?                BTN_ROW7
+
+### SW42  (6 pads)
+    1 ?                
+    2 ?                
+    3 ?                
+    4 ?                
+    5 ?                $4N23100
+    6 ?                BTN_ROW7
+
+### SW45  (4 pads)
+    1 ?                GND
+    2 ?                GND
+    3 ?                $1N90934
+    4 ?                $1N90934
+
+### SW46  (4 pads)
+    1 ?                RUN
+    2 ?                RUN
+    3 ?                $1N90905
+    4 ?                $1N90905
+
+### TP1  (1 pads)
+    1 ?                GND
+
+### TP2  (1 pads)
+    1 ?                GND
+
+### TP3  (1 pads)
+    1 ?                BAT
+
+### TP4  (1 pads)
+    1 ?                VBUS
+
+### TP5  (1 pads)
+    1 ?                VIN
+
+### TP6  (1 pads)
+    1 ?                3V3
+
+### TP7  (1 pads)
+    1 ?                LEDA
+
+### TP8  (1 pads)
+    1 ?                1V1
+
+### TP10  (1 pads)
+    1 ?                SW_DISP
+
+### TP11  (1 pads)
+    1 ?                SW_3V3
+
+### TP12  (1 pads)
+    1 ?                V_DISP_EN
+
+### TP13  (1 pads)
+    1 ?                PG
+
+### TP14  (1 pads)
+    1 ?                V_DISP_PWM
+
+### TP15  (1 pads)
+    1 ?                BAT_TS
+
+### TP16  (1 pads)
+    1 ?                QSPI_SS
+
+### TP17  (1 pads)
+    1 ?                RUN
+
+### TP19  (1 pads)
+    1 ?                FB_DISP
+
+### TP20  (1 pads)
+    1 ?                FB_3V3
+
+### TP21  (1 pads)
+    1 ?                LEDK
+
+### TP22  (1 pads)
+    1 ?                SW_3V3_2
+
+### U1  (81 pads)
+    1 ?                CH_EN2
+    2 ?                CH_CE#
+    3 ?                LT_INT#
+    4 ?                LT_DB15
+    5 ?                3V3
+    6 ?                LT_DB14
+    7 ?                LT_DB13
+    8 ?                LT_DB12
+    9 ?                LT_DB11
+   10 ?                1V1
+   11 ?                LT_DB10
+   12 ?                LT_DB9
+   13 ?                LT_DB8
+   14 ?                LT_DB7
+   15 ?                3V3
+   16 ?                LT_DB6
+   17 ?                LT_DB5
+   18 ?                LT_DB4
+   19 ?                LT_DB3
+   20 ?                LT_DB2
+   21 ?                LT_DB1
+   22 ?                LT_DB0
+   23 ?                LT_WAIT#
+   24 ?                3V3
+   25 ?                LT_A0
+   26 ?                LT_WR#
+   27 ?                LT_RD#
+   28 ?                LT_CS#
+   29 ?                3V3
+   30 ?                $1N39533
+   31 ?                $1N39598
+   32 ?                1V1
+   33 ?                SWCLK
+   34 ?                SWDIO
+   35 ?                RUN
+   36 ?                LT_RST#
+   37 ?                LT_MODE
+   38 ?                SDA
+   39 ?                SCL
+   40 ?                BTN_ROW7
+   41 ?                3V3
+   42 ?                TOUCH_INT
+   43 ?                BTN_ROW2
+   44 ?                BTN_ROW5
+   45 ?                BTN_ROW3
+   46 ?                BTN_ROW4
+   47 ?                BTN_ROW6
+   48 ?                BTN_COLUMN1
+   49 ?                BTN_ROW1
+   50 ?                3V3
+   51 ?                1V1
+   52 ?                PS_SYNC
+   53 ?                BTN_COLUMN2
+   54 ?                BTN_COLUMN3
+   55 ?                BTN_COLUMN4
+   56 ?                BTN_COLUMN5
+   57 ?                BTN_COLUMN6
+   58 ?                PG
+   59 ?                3V3
+   60 ?                3V3
+   61 ?                $1N70685
+   62 ?                GND
+   63 ?                $1N39335
+   64 ?                3V3
+   65 ?                1V1
+   66 ?                $1N40157
+   67 ?                $1N40194
+   68 ?                3V3
+   69 ?                3V3
+   70 ?                QSPI_SD3
+   71 ?                QSPI_SCLK
+   72 ?                QSPI_SD0
+   73 ?                QSPI_SD2
+   74 ?                QSPI_SD1
+   75 ?                QSPI_SS
+   76 ?                3V3
+   77 ?                QSPI_SS2
+   78 ?                CHG_STATE#
+   79 ?                CH_EN1
+   80 ?                CH_PGOOD#
+   81 ?                GND
+
+### U2  (8 pads)
+    1 ?                QSPI_SS
+    2 ?                QSPI_SD1
+    3 ?                QSPI_SD2
+    4 ?                GND
+    5 ?                QSPI_SD0
+    6 ?                QSPI_SCLK
+    7 ?                QSPI_SD3
+    8 ?                3V3
+
+### U3  (8 pads)
+    1 ?                QSPI_SS2
+    2 ?                QSPI_SD1
+    3 ?                QSPI_SD2
+    4 ?                GND
+    5 ?                QSPI_SD0
+    6 ?                QSPI_SCLK
+    7 ?                QSPI_SD3
+    8 ?                3V3
+
+### U4  (4 pads)
+    1 ?                $1N39533
+    2 ?                GND
+    3 ?                $1N39603
+    4 ?                GND
+
+### U5  (5 pads)
+    1 ?                SW_DISP
+    2 ?                GND
+    3 ?                FB_DISP
+    4 ?                V_DISP_EN
+    5 ?                VIN
+
+### U6  (2 pads)
+    1 ?                PAD6
+    2 ?                
+
+### U7  (16 pads)
+    1 ?                $3N3043
+    2 ?                $3N3043
+    3 ?                $3N3043
+    4 ?                $3N3043
+  A1B12 ?                GND
+  A4B9 ?                VBUS
+   A5 ?                $3N2832
+   A6 ?                D+
+   A7 ?                D-
+   A8 ?                
+  B1A12 ?                GND
+  B4A9 ?                VBUS
+   B5 ?                $3N2830
+   B6 ?                D+
+   B7 ?                D-
+   B8 ?                
+
+### U9  (16 pads)
+    1 ?                GND
+    2 ?                $4N4815
+    3 ?                $4N4816
+    4 ?                $4N31721
+    5 ?                $4N31763
+    6 ?                $4N31805
+    7 ?                $4N31847
+    8 ?                $4N31889
+    9 ?                $4N32079
+   10 OUT              $4N32081
+   11 ?                $4N32083
+   12 ?                $4N32085
+   13 ?                TOUCH_INT
+   14 ?                SCL
+   15 ?                SDA
+   16 ?                3V3
+
+### U10  (128 pads)
+    1 ?                $6N1412
+    2 ?                $6N1455
+    3 ?                3V3
+    4 ?                LT_VDD_C
+    5 ?                GND
+    6 ?                
+    7 ?                
+    8 ?                
+    9 ?                LT_MODE
+   10 ?                GND
+   11 ?                3V3
+   12 ?                LT_RST#
+   13 ?                LT_CS#
+   14 ?                LT_RD#
+   15 ?                LT_WR#
+   16 ?                LT_A0
+   17 ?                LT_WAIT#
+   18 ?                LT_DB0
+   19 ?                LT_DB1
+   20 ?                LT_DB2
+   21 ?                LT_DB3
+   22 ?                LT_DB4
+   23 ?                3V3
+   24 ?                GND
+   25 ?                LT_DB5
+   26 ?                LT_DB6
+   27 ?                LT_DB7
+   28 ?                LT_DB8
+   29 ?                LT_DB9
+   30 ?                LT_DB10
+   31 ?                LT_DB11
+   32 ?                LT_DB12
+   33 ?                LT_DB13
+   34 ?                LT_DB14
+   35 ?                LT_DB15
+   36 ?                LT_INT#
+   37 ?                
+   38 ?                
+   39 ?                
+   40 ?                
+   41 ?                
+   42 ?                3V3
+   43 ?                GND
+   44 ?                
+   45 ?                
+   46 ?                
+   47 ?                
+   48 ?                
+   49 ?                
+   50 ?                
+   51 ?                
+   52 ?                
+   53 ?                
+   54 ?                
+   55 ?                
+   56 ?                
+   57 ?                
+   58 ?                
+   59 ?                
+   60 ?                
+   61 ?                
+   62 ?                3V3
+   63 ?                LT_VDD_C
+   64 ?                GND
+   65 ?                
+   66 ?                
+   67 ?                
+   68 ?                
+   69 ?                
+   70 ?                
+   71 ?                
+   72 ?                
+   73 ?                
+   74 ?                
+   75 ?                3V3
+   76 ?                GND
+   77 ?                
+   78 ?                
+   79 ?                
+   80 ?                
+   81 ?                
+   82 ?                
+   83 ?                
+   84 ?                
+   85 ?                
+   86 ?                
+   87 ?                
+   88 ?                3V3
+   89 ?                GND
+   90 ?                V_DISP_EN
+   91 ?                V_DISP_PWM
+   92 ?                $6N32090
+   93 ?                $6N25685
+   94 ?                $6N30909
+   95 ?                $6N25945
+   96 ?                $6N30905
+   97 ?                3V3
+   98 ?                GND
+   99 ?                $6N24507
+  100 ?                $6N24515
+  101 ?                $6N24499
+  102 ?                $6N24491
+  103 ?                $6N24429
+  104 ?                $6N24421
+  105 ?                $6N24413
+  106 ?                $6N24405
+  107 ?                $6N24154
+  108 ?                $6N24146
+  109 ?                3V3
+  110 ?                GND
+  111 ?                LT_VDD_C
+  112 ?                $6N24138
+  113 ?                $6N24078
+  114 ?                $6N24072
+  115 ?                $6N24066
+  116 ?                $6N24060
+  117 ?                $6N24277
+  118 ?                $6N23916
+  119 ?                $6N23928
+  120 ?                $6N23922
+  121 ?                3V3
+  122 ?                GND
+  123 ?                $6N23986
+  124 ?                $6N23545
+  125 ?                $6N23537
+  126 ?                $6N23530
+  127 ?                $6N21952
+  128 ?                
+
+### U11  (17 pads)
+    1 ?                BAT_TS
+    2 ?                BAT
+    3 ?                BAT
+    4 ?                CH_CE#
+    5 ?                CH_EN2
+    6 ?                CH_EN1
+    7 ?                CH_PGOOD#
+    8 ?                GND
+    9 ?                CHG_STATE#
+   10 ?                VIN
+   11 ?                VIN
+   12 ?                $3N23139
+   13 ?                VBUS
+   14 ?                $3N13652
+   15 ?                GND
+   16 ?                $3N13398
+   17 ?                GND
+
+### U12  (2 pads)
+    1 SHELL            PAD0
+    2 ?                
+
+### U13  (2 pads)
+    1 ?                PAD1
+    2 ?                
+
+### U14  (2 pads)
+    1 ?                PAD2
+    2 ?                
+
+### U15  (2 pads)
+    1 ?                PAD7
+    2 ?                
+
+### U16  (2 pads)
+    1 ?                PAD3
+    2 ?                
+
+### U17  (2 pads)
+    1 ?                PAD5
+    2 ?                
+
+### U18  (2 pads)
+    1 ?                PAD4
+    2 ?                
+
+### U19  (2 pads)
+    1 ?                PAD8
+    2 ?                
+
+### U20  (3 pads)
+    1 ?                SWDIO
+    2 ?                GND
+    3 ?                SWCLK
+
+### U22  (2 pads)
+    1 ?                GND
+    2 ?                LEDA
+
+### U23  (15 pads)
+    1 ?                $3N32959
+    2 ?                GND
+    3 ?                FB_3V3
+    4 ?                3V3
+    5 ?                3V3
+    6 ?                SW_3V3_2
+    7 ?                SW_3V3_2
+    8 VCC              SW_3V3
+    9 ?                SW_3V3
+   10 ?                VIN
+   11 ?                VIN
+   12 ?                VIN
+   13 ?                PS_SYNC
+   14 ?                PG
+   15 ?                GND
+
+### U24  (2 pads)
+    1 ?                SW_3V3_2
+    2 ?                SW_3V3
+
+### X2  (4 pads)
+    1 ?                $6N1455
+    2 ?                GND
+    3 ?                $6N1412
+    4 ?                GND
